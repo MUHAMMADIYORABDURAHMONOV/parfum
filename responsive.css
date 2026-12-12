@@ -1,0 +1,210 @@
+/* ==========================================================================
+   BRAND PARFUM — Moslashuvchan Dizayn (responsive.css)
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+    .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .filters-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nav-list {
+        gap: 12px;
+    }
+
+    .nav-link {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 992px) {
+    .section-padding {
+        padding: 68px 0;
+    }
+
+    .hamburger {
+        display: inline-flex;
+    }
+
+    .desktop-auth {
+        display: none;
+    }
+
+    .navbar {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 82%;
+        max-width: 340px;
+        height: 100vh;
+        background: var(--bg-card);
+        border-left: 1px solid var(--border-color);
+        padding: 84px 24px 32px;
+        z-index: 950;
+        overflow-y: auto;
+        transition: right 0.35s ease;
+        box-shadow: var(--shadow-md);
+    }
+
+    .navbar.active {
+        right: 0;
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .nav-link {
+        font-size: 16px;
+        padding: 6px 0;
+        width: 100%;
+    }
+
+    .mobile-auth-actions {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 24px;
+        padding-top: 20px;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .about-grid,
+    .reviews-layout,
+    .contact-grid,
+    .detail-layout,
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .top-bar-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 6px;
+    }
+
+    .top-bar p {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 56px 0;
+    }
+
+    .hero-stats {
+        gap: 20px;
+    }
+
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .product-img-wrap {
+        height: 205px;
+    }
+
+    .product-body {
+        padding: 14px;
+    }
+
+    .product-name {
+        font-size: 15.5px;
+    }
+
+    .product-card-actions {
+        grid-template-columns: 1fr;
+    }
+
+    .filters-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews-list {
+        grid-template-columns: 1fr;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .form-row-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-dialog {
+        padding: 20px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header-inner {
+        min-height: 64px;
+    }
+
+    .logo-icon {
+        width: 34px;
+        height: 34px;
+        font-size: 17px;
+    }
+
+    .brand-main {
+        font-size: 16px;
+        letter-spacing: 1.5px;
+    }
+
+    .brand-sub {
+        font-size: 9.5px;
+        letter-spacing: 3px;
+    }
+
+    .action-icon-btn {
+        width: 35px;
+        height: 35px;
+        font-size: 17px;
+    }
+
+    .hamburger {
+        width: 36px;
+        height: 36px;
+        font-size: 20px;
+    }
+
+    .filters-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brands-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toast-container {
+        left: 14px;
+        right: 14px;
+        bottom: 14px;
+        max-width: none;
+    }
+}

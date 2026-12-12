@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BRAND PARFUM — Premium Original Parfyumeriya Do‘koni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css" />
+</head>
+<body>
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <p data-i18n="top_promo">O‘zbekiston bo‘ylab bepul yetkazib berish — 500 000 so‘mdan yuqori xaridlar uchun!</p>
+            <div class="top-controls">
+                <select id="languageSelect" class="lang-select" aria-label="Tilni tanlang">
+                    <option value="uz">🇺🇿 O‘zbek tili</option>
+                    <option value="en">🇬🇧 English</option>
+                    <option value="ru">🇷🇺 Русский</option>
+                </select>
+                <button type="button" id="themeToggle" class="theme-btn" title="Kunduzgi / Tungi rejim" aria-label="Kunduzgi va tungi rejimni almashtirish">
+                    <i class="ri-moon-line" id="themeIcon"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="BRAND PARFUM bosh sahifa">
+                <span class="logo-icon"><i class="ri-sparkling-2-fill"></i></span>
+                <span class="logo-text">
+                    <strong class="brand-main">BRAND</strong>
+                    <span class="brand-sub">PARFUM</span>
+                </span>
+            </a>
+
+            <nav class="navbar" id="navbar" aria-label="Asosiy menyu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav_home">Bosh sahifa</a></li>
+                    <li><a href="#catalog" class="nav-link" data-filter-cat="all" data-i18n="nav_all">Barcha atirlar</a></li>
+                    <li><a href="#catalog" class="nav-link" data-filter-cat="men" data-i18n="nav_men">Erkaklar atirlari</a></li>
+                    <li><a href="#catalog" class="nav-link" data-filter-cat="women" data-i18n="nav_women">Ayollar atirlari</a></li>
+                    <li><a href="#catalog" class="nav-link" data-filter-cat="unisex" data-i18n="nav_unisex">Uniseks atirlar</a></li>
+                    <li><a href="#brands" class="nav-link" data-i18n="nav_brands">Brendlar</a></li>
+                    <li><a href="#discounts" class="nav-link" data-i18n="nav_discounts">Chegirmalar</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav_about">Biz haqimizda</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Aloqa</a></li>
+                </ul>
+                <div class="mobile-auth-actions">
+                    <button type="button" class="btn btn-outline btn-sm open-auth-btn" data-tab="login" data-i18n="nav_login">Kirish</button>
+                    <button type="button" class="btn btn-gold btn-sm open-auth-btn" data-tab="register" data-i18n="nav_register">Ro‘yxatdan o‘tish</button>
+                </div>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="action-icon-btn" id="openWishlistBtn" title="Sevimlilar" aria-label="Sevimlilar ro‘yxati">
+                    <i class="ri-heart-3-line"></i>
+                    <span class="badge" id="wishlistCount">0</span>
+                </button>
+                <button type="button" class="action-icon-btn" id="openCartBtn" title="Savatcha" aria-label="Savatcha">
+                    <i class="ri-shopping-bag-3-line"></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+
+                <div class="desktop-auth" id="authHeaderArea">
+                    <button type="button" class="text-link-btn open-auth-btn" data-tab="login" data-i18n="nav_login">Kirish</button>
+                    <span class="divider">/</span>
+                    <button type="button" class="btn btn-gold btn-sm open-auth-btn" data-tab="register" data-i18n="nav_register">Ro‘yxatdan o‘tish</button>
+                </div>
+
+                <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Menyuni ochish">
+                    <i class="ri-menu-3-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-subtitle" data-i18n="hero_badge">100% ORIGINAL PARFYUMERIYA KOLLEKSIYASI</span>
+            <h1 class="hero-title" data-i18n="hero_title">O‘zingizga mos iforni kashf eting</h1>
+            <p class="hero-desc" data-i18n="hero_desc">
+                Dunyoning eng nufuzli parfyumeriya uylaridan saralangan nodir va hashamatli atirlar olami.
+                Har bir tomchida o‘zgacha uslub va joziba.
+            </p>
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn btn-gold btn-lg" data-i18n="btn_view_perfumes">Atirlarni ko‘rish</a>
+                <a href="#discounts" class="btn btn-outline-light btn-lg" data-i18n="btn_view_discounts">Chegirmalarni ko‘rish</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <strong>50+</strong>
+                    <span data-i18n="stat_scents">Original Atirlar</span>
+                </div>
+                <div class="stat-item">
+                    <strong>20+</strong>
+                    <span data-i18n="stat_brands">Jahon Brendlari</span>
+                </div>
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span data-i18n="stat_guarantee">Sifat Kafolati</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-soft" id="brands">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="brands_tag">DUNYO BRENDLARI</span>
+                <h2 class="section-title" data-i18n="brands_title">Mashhur Parfyumeriya Uylari</h2>
+                <p class="section-subtitle" data-i18n="brands_sub">Brendni tanlang va unga tegishli barcha original atirlarni ko‘ring</p>
+            </div>
+            <div class="brands-grid" id="brandsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="featured">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="featured_tag">MAXSUS TANLOV</span>
+                <h2 class="section-title" data-i18n="featured_title">Saralangan Kolleksiyalar</h2>
+            </div>
+            <div class="featured-tabs" role="tablist">
+                <button type="button" class="tab-btn active" data-featured="popular" data-i18n="tab_popular">Mashhur atirlar</button>
+                <button type="button" class="tab-btn" data-featured="new" data-i18n="tab_new">Yangi kelganlar</button>
+                <button type="button" class="tab-btn" data-featured="bestseller" data-i18n="tab_bestseller">Eng ko‘p sotilganlar</button>
+            </div>
+            <div class="products-grid" id="featuredProductsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-soft" id="catalog">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="catalog_tag">TO‘LIQ KATALOG</span>
+                <h2 class="section-title" data-i18n="catalog_title">Barcha Original Atirlar (50 ta)</h2>
+            </div>
+
+            <div class="filter-bar">
+                <div class="search-box">
+                    <i class="ri-search-2-line"></i>
+                    <input type="text" id="searchInput" data-i18n-placeholder="search_placeholder" placeholder="Atir nomi yoki brendini yozing..." autocomplete="off" />
+                    <button type="button" id="clearSearchBtn" class="clear-search" title="Tozalash" aria-label="Qidiruvni tozalash">
+                        <i class="ri-close-line"></i>
+                    </button>
+                </div>
+
+                <div class="filters-grid">
+                    <select id="categoryFilter" class="filter-select" aria-label="Kategoriya bo‘yicha filtr">
+                        <option value="all" data-i18n="filter_cat_all">Barcha kategoriyalar</option>
+                        <option value="men" data-i18n="nav_men">Erkaklar atirlari</option>
+                        <option value="women" data-i18n="nav_women">Ayollar atirlari</option>
+                        <option value="unisex" data-i18n="nav_unisex">Uniseks atirlar</option>
+                    </select>
+
+                    <select id="brandFilter" class="filter-select" aria-label="Brend bo‘yicha filtr">
+                        <option value="all" data-i18n="filter_brand_all">Barcha brendlar</option>
+                    </select>
+
+                    <select id="volumeFilter" class="filter-select" aria-label="Hajm bo‘yicha filtr">
+                        <option value="all" data-i18n="filter_vol_all">Barcha hajmlar</option>
+                        <option value="30">30 ml</option>
+                        <option value="50">50 ml</option>
+                        <option value="100">100 ml</option>
+                    </select>
+
+                    <select id="priceFilter" class="filter-select" aria-label="Narx bo‘yicha filtr">
+                        <option value="all" data-i18n="filter_price_all">Barcha narxlar</option>
+                        <option value="0-1000000" data-i18n="price_under_1m">1 000 000 so‘mgacha</option>
+                        <option value="1000000-2000000" data-i18n="price_1m_2m">1 000 000 – 2 000 000 so‘m</option>
+                        <option value="2000000-3500000" data-i18n="price_2m_35m">2 000 000 – 3 500 000 so‘m</option>
+                        <option value="3500000-99999999" data-i18n="price_above_35m">3 500 000 so‘mdan yuqori</option>
+                    </select>
+
+                    <select id="ratingFilter" class="filter-select" aria-label="Reyting bo‘yicha filtr">
+                        <option value="all" data-i18n="filter_rating_all">Barcha reytinglar</option>
+                        <option value="4.9">4.9 ★ va yuqori</option>
+                        <option value="4.8">4.8 ★ va yuqori</option>
+                        <option value="4.7">4.7 ★ va yuqori</option>
+                        <option value="4.5">4.5 ★ va yuqori</option>
+                    </select>
+
+                    <select id="sortFilter" class="filter-select" aria-label="Saralash">
+                        <option value="default" data-i18n="sort_default">Saralash: Standart</option>
+                        <option value="price-asc" data-i18n="sort_price_asc">Arzonidan qimmatiga</option>
+                        <option value="price-desc" data-i18n="sort_price_desc">Qimmatidan arzoniga</option>
+                        <option value="popular" data-i18n="sort_popular">Eng mashhurlari</option>
+                        <option value="newest" data-i18n="sort_newest">Eng yangilari</option>
+                        <option value="rating" data-i18n="sort_rating">Eng yuqori reytinglilar</option>
+                    </select>
+                </div>
+
+                <div class="filter-bottom-row">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="discountOnlyFilter" />
+                        <span data-i18n="filter_discount_only">Faqat chegirmadagi mahsulotlar</span>
+                    </label>
+                    <div class="filter-meta">
+                        <span id="resultsCountText">50 ta mahsulot topildi</span>
+                        <button type="button" class="btn btn-outline btn-sm" id="resetFiltersBtn" data-i18n="btn_reset_filters">Filtrlarni tozalash</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="products-grid" id="mainProductsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-dark-gold" id="discounts">
+        <div class="container">
+            <div class="section-header light-header">
+                <span class="section-tag" data-i18n="discount_tag">MAXSUS TAKLIFLAR</span>
+                <h2 class="section-title" data-i18n="discount_title">Chegirmadagi Hashamatli Atirlar</h2>
+                <p class="section-subtitle" data-i18n="discount_sub">Cheklangan muddatli maxsus narxlarda original iforlarni xarid qiling</p>
+            </div>
+            <div class="products-grid" id="discountProductsGrid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="about">
+        <div class="container about-grid">
+            <div class="about-visual">
+                <div class="about-card-luxury">
+                    <i class="ri-vip-crown-2-line"></i>
+                    <h3>BRAND PARFUM</h3>
+                    <p data-i18n="about_badge_text">Rasmiy va original parfyumeriya butiki — 2018-yildan beri xizmatingizda</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-tag" data-i18n="about_tag">BIZ HAQIMIZDA</span>
+                <h2 class="section-title" data-i18n="about_title">Nafislik va Sifat Uyg‘unligi</h2>
+                <p data-i18n="about_p1">
+                    BRAND PARFUM — bu shunchaki atirlar do‘koni emas, balki har bir mijozning shaxsiy xarakteri va uslubini ochib beruvchi hashamatli parfyumeriya olamidir. Biz faqat Yevropa va Yaqin Sharqning rasmiy distribyutorlaridan keltirilgan 100% original mahsulotlarni taqdim etamiz.
+                </p>
+                <p data-i18n="about_p2">
+                    Har bir flakon maxsus sharoitda saqlanadi va xaridorga kafolat sertifikati bilan yetkazib beriladi.
+                </p>
+                <div class="about-features">
+                    <div class="feat-box">
+                        <i class="ri-shield-check-line"></i>
+                        <div>
+                            <h4 data-i18n="feat_1_title">100% Original</h4>
+                            <p data-i18n="feat_1_desc">Barcha mahsulotlar batch-kod orqali tekshirilgan</p>
+                        </div>
+                    </div>
+                    <div class="feat-box">
+                        <i class="ri-truck-line"></i>
+                        <div>
+                            <h4 data-i18n="feat_2_title">Tezkor Yetkazib Berish</h4>
+                            <p data-i18n="feat_2_desc">Toshkent bo‘ylab 2 soatda, viloyatlarga 24 soatda</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-soft" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="reviews_tag">FIKR-MULOHAZALAR</span>
+                <h2 class="section-title" data-i18n="reviews_title">Xaridorlarimiz Tajribasi</h2>
+                <p class="section-subtitle" data-i18n="reviews_note">Quyida namuna sharhlar ko‘rsatilgan; siz ham o‘z fikringizni qo‘shishingiz mumkin</p>
+            </div>
+
+            <div class="reviews-layout">
+                <div class="reviews-list" id="reviewsList"></div>
+
+                <div class="review-form-card">
+                    <h3 data-i18n="review_form_title">O‘z fikringizni qoldiring</h3>
+                    <form id="reviewForm">
+                        <div class="form-group">
+                            <label for="revName" data-i18n="label_name">Ismingiz</label>
+                            <input type="text" id="revName" required placeholder="Masalan: Azizbek" />
+                        </div>
+                        <div class="form-group">
+                            <label for="revProduct" data-i18n="label_perfume">Xarid qilgan atiringiz</label>
+                            <select id="revProduct"></select>
+                        </div>
+                        <div class="form-group">
+                            <label for="revRating" data-i18n="label_rating">Baho (1-5 yulduz)</label>
+                            <select id="revRating">
+                                <option value="5">★★★★★ (5.0)</option>
+                                <option value="4">★★★★☆ (4.0)</option>
+                                <option value="3">★★★☆☆ (3.0)</option>
+                                <option value="2">★★☆☆☆ (2.0)</option>
+                                <option value="1">★☆☆☆☆ (1.0)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="revText" data-i18n="label_comment">Fikr matni</label>
+                            <textarea id="revText" rows="3" required placeholder="Atir haqida taassurotlaringiz..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100" data-i18n="btn_submit_review">Fikrni yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title" data-i18n="faq_title">Ko‘p Beriladigan Savollar</h2>
+            </div>
+            <div class="faq-list" id="faqList"></div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-soft" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">BOG‘LANISH</span>
+                <h2 class="section-title" data-i18n="contact_title">Biz Bilan Aloqa</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-card">
+                    <h3 data-i18n="contact_info_heading">Do‘kon Ma’lumotlari</h3>
+                    <div class="contact-item">
+                        <i class="ri-phone-line"></i>
+                        <div>
+                            <span data-i18n="contact_phone_lbl">Telefon raqam:</span>
+                            <a href="tel:+998901234567">+998 90 123 45 67</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-mail-line"></i>
+                        <div>
+                            <span>Email:</span>
+                            <a href="mailto:info@brandparfum.uz">info@brandparfum.uz</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ri-map-pin-2-line"></i>
+                        <div>
+                            <span data-i18n="contact_addr_lbl">Do‘kon manzili:</span>
+                            <p data-i18n="contact_addr_val">Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links-row">
+                        <a href="https://t.me/brandparfum_uz" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            <i class="ri-telegram-fill"></i> Telegram
+                        </a>
+                        <a href="https://instagram.com/brandparfum_uz" target="_blank" rel="noopener noreferrer" class="social-pill">
+                            <i class="ri-instagram-fill"></i> Instagram
+                        </a>
+                    </div>
+
+                    <div class="map-placeholder" id="mapContainer">
+                        <iframe
+                            title="BRAND PARFUM Joylashuvi"
+                            src="https://www.openstreetmap.org/export/embed.html?bbox=69.265%2C41.320%2C69.295%2C41.340&amp;layer=mapnik"
+                            loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <h3 data-i18n="contact_form_heading">Xabar Yuborish</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" data-i18n="label_name">Ismingiz</label>
+                            <input type="text" id="contactName" required placeholder="Ismingizni kiriting" />
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone" data-i18n="label_phone">Telefon raqam</label>
+                            <input type="tel" id="contactPhone" required placeholder="+998 90 000 00 00" />
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage" data-i18n="label_message">Xabaringiz</label>
+                            <textarea id="contactMessage" rows="4" required placeholder="Savolingiz yoki murojaatingizni yozing..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-gold w-100" data-i18n="btn_send_msg">Xabarni yuborish</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-icon"><i class="ri-sparkling-2-fill"></i></span>
+                    <span class="logo-text">
+                        <strong class="brand-main">BRAND</strong>
+                        <span class="brand-sub">PARFUM</span>
+                    </span>
+                </a>
+                <p class="footer-desc" data-i18n="footer_desc">
+                    O‘zbekistondagi premium original parfyumeriya do‘koni. Sizning uslubingizga mos hashamatli iforlar.
+                </p>
+                <div class="footer-socials">
+                    <a href="https://t.me/brandparfum_uz" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="ri-telegram-fill"></i></a>
+                    <a href="https://instagram.com/brandparfum_uz" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="ri-instagram-fill"></i></a>
+                    <a href="mailto:info@brandparfum.uz" aria-label="Email"><i class="ri-mail-fill"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer_sections">Bo‘limlar</h4>
+                <ul>
+                    <li><a href="#home" data-i18n="nav_home">Bosh sahifa</a></li>
+                    <li><a href="#catalog" data-i18n="nav_all">Barcha atirlar</a></li>
+                    <li><a href="#brands" data-i18n="nav_brands">Brendlar</a></li>
+                    <li><a href="#discounts" data-i18n="nav_discounts">Chegirmalar</a></li>
+                    <li><a href="#about" data-i18n="nav_about">Biz haqimizda</a></li>
+                    <li><a href="#contact" data-i18n="nav_contact">Aloqa</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer_categories">Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#catalog" data-filter-cat="men" data-i18n="nav_men">Erkaklar atirlari</a></li>
+                    <li><a href="#catalog" data-filter-cat="women" data-i18n="nav_women">Ayollar atirlari</a></li>
+                    <li><a href="#catalog" data-filter-cat="unisex" data-i18n="nav_unisex">Uniseks atirlar</a></li>
+                    <li><a href="#catalog">Dior, Chanel, Tom Ford</a></li>
+                    <li><a href="#catalog">Creed, YSL, Gucci</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4 data-i18n="footer_contact">Aloqa</h4>
+                <ul class="footer-contact-list">
+                    <li><i class="ri-phone-line"></i> +998 90 123 45 67</li>
+                    <li><i class="ri-mail-line"></i> info@brandparfum.uz</li>
+                    <li><i class="ri-map-pin-line"></i> <span data-i18n="contact_addr_val">Toshkent sh., Amir Temur shoh ko‘chasi, 108-uy</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2026 <strong>BRAND PARFUM</strong>. <span data-i18n="footer_rights">Barcha huquqlar himoyalangan.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="drawer" id="cartDrawer" aria-hidden="true">
+        <div class="drawer-backdrop" data-close-drawer="cartDrawer"></div>
+        <aside class="drawer-panel">
+            <div class="drawer-header">
+                <h3><i class="ri-shopping-bag-3-line text-gold"></i> <span data-i18n="cart_title">Savatcha</span></h3>
+                <button type="button" class="modal-close" data-close-drawer="cartDrawer" aria-label="Yopish"><i class="ri-close-line"></i></button>
+            </div>
+            <div class="drawer-body" id="cartItemsContainer"></div>
+            <div class="drawer-footer">
+                <div class="cart-total-row">
+                    <span data-i18n="cart_total">Umumiy narx:</span>
+                    <strong id="cartTotalPrice">0 so‘m</strong>
+                </div>
+                <div class="cart-footer-btns">
+                    <button type="button" class="btn btn-outline btn-sm" id="clearCartBtn" data-i18n="btn_clear_cart">Tozalash</button>
+                    <button type="button" class="btn btn-gold btn-sm" id="proceedCheckoutBtn" data-i18n="btn_checkout">Buyurtma berish</button>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <div class="drawer" id="wishlistDrawer" aria-hidden="true">
+        <div class="drawer-backdrop" data-close-drawer="wishlistDrawer"></div>
+        <aside class="drawer-panel">
+            <div class="drawer-header">
+                <h3><i class="ri-heart-3-fill text-gold"></i> <span data-i18n="wishlist_title">Sevimlilar</span></h3>
+                <button type="button" class="modal-close" data-close-drawer="wishlistDrawer" aria-label="Yopish"><i class="ri-close-line"></i></button>
+            </div>
+            <div class="drawer-body" id="wishlistItemsContainer"></div>
+        </aside>
+    </div>
+
+    <div class="modal" id="productDetailModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal="productDetailModal"></div>
+        <div class="modal-dialog modal-lg">
+            <button type="button" class="modal-close" data-close-modal="productDetailModal" aria-label="Yopish"><i class="ri-close-line"></i></button>
+            <div id="productDetailBody"></div>
+        </div>
+    </div>
+
+    <div class="modal" id="authModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal="authModal"></div>
+        <div class="modal-dialog modal-sm">
+            <button type="button" class="modal-close" data-close-modal="authModal" aria-label="Yopish"><i class="ri-close-line"></i></button>
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab-btn active" id="tabLoginBtn" data-i18n="nav_login">Kirish</button>
+                <button type="button" class="auth-tab-btn" id="tabRegisterBtn" data-i18n="nav_register">Ro‘yxatdan o‘tish</button>
+            </div>
+
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label for="loginIdentifier" data-i18n="label_email_phone">Email yoki telefon raqam</label>
+                    <input type="text" id="loginIdentifier" required placeholder="example@mail.com yoki +99890..." />
+                </div>
+                <div class="form-group">
+                    <label for="loginPassword" data-i18n="label_password">Parol</label>
+                    <input type="password" id="loginPassword" required placeholder="••••••••" />
+                </div>
+                <p class="form-error" id="loginError"></p>
+                <button type="submit" class="btn btn-gold w-100" data-i18n="nav_login">Kirish</button>
+            </form>
+
+            <form id="registerForm" class="auth-form hidden">
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label for="regFirstName" data-i18n="label_first_name">Ism</label>
+                        <input type="text" id="regFirstName" required placeholder="Ism" />
+                    </div>
+                    <div class="form-group">
+                        <label for="regLastName" data-i18n="label_last_name">Familiya</label>
+                        <input type="text" id="regLastName" required placeholder="Familiya" />
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="regPhone" data-i18n="label_phone">Telefon raqam</label>
+                    <input type="tel" id="regPhone" required placeholder="+998 90 123 45 67" />
+                </div>
+                <div class="form-group">
+                    <label for="regEmail">Email</label>
+                    <input type="email" id="regEmail" required placeholder="name@example.com" />
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label for="regPassword" data-i18n="label_password">Parol</label>
+                        <input type="password" id="regPassword" required placeholder="Kamida 6 belgi" />
+                    </div>
+                    <div class="form-group">
+                        <label for="regConfirmPassword" data-i18n="label_confirm_password">Parolni tasdiqlash</label>
+                        <input type="password" id="regConfirmPassword" required placeholder="Parolni takrorlang" />
+                    </div>
+                </div>
+                <p class="form-error" id="registerError"></p>
+                <button type="submit" class="btn btn-gold w-100" data-i18n="nav_register">Ro‘yxatdan o‘tish</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="modal" id="checkoutModal" aria-hidden="true">
+        <div class="modal-backdrop" data-close-modal="checkoutModal"></div>
+        <div class="modal-dialog modal-lg">
+            <button type="button" class="modal-close" data-close-modal="checkoutModal" aria-label="Yopish"><i class="ri-close-line"></i></button>
+            <h2 class="modal-heading" data-i18n="checkout_title">Buyurtmani Rasmiylashtirish</h2>
+            <div class="checkout-grid">
+                <form id="checkoutForm" class="checkout-form">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="ordFirstName" data-i18n="label_first_name">Ism *</label>
+                            <input type="text" id="ordFirstName" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="ordLastName" data-i18n="label_last_name">Familiya *</label>
+                            <input type="text" id="ordLastName" required />
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="ordPhone" data-i18n="label_phone">Telefon raqam *</label>
+                            <input type="tel" id="ordPhone" required placeholder="+998 90 123 45 67" />
+                        </div>
+                        <div class="form-group">
+                            <label for="ordRegion" data-i18n="label_region">Viloyat *</label>
+                            <select id="ordRegion" required>
+                                <option value="Toshkent shahri">Toshkent shahri</option>
+                                <option value="Toshkent viloyati">Toshkent viloyati</option>
+                                <option value="Samarqand">Samarqand</option>
+                                <option value="Buxoro">Buxoro</option>
+                                <option value="Andijon">Andijon</option>
+                                <option value="Farg‘ona">Farg‘ona</option>
+                                <option value="Namangan">Namangan</option>
+                                <option value="Xorazm">Xorazm</option>
+                                <option value="Qashqadaryo">Qashqadaryo</option>
+                                <option value="Surxondaryo">Surxondaryo</option>
+                                <option value="Navoiy">Navoiy</option>
+                                <option value="Jizzax">Jizzax</option>
+                                <option value="Sirdaryo">Sirdaryo</option>
+                                <option value="Qoraqalpog‘iston">Qoraqalpog‘iston</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="ordDistrict" data-i18n="label_district">Tuman yoki shahar *</label>
+                            <input type="text" id="ordDistrict" required placeholder="Masalan: Yunusobod tumani" />
+                        </div>
+                        <div class="form-group">
+                            <label for="ordAddress" data-i18n="label_address">To‘liq manzil *</label>
+                            <input type="text" id="ordAddress" required placeholder="Ko‘cha, uy, xonadon" />
+                        </div>
+                    </div>
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="ordDelivery" data-i18n="label_delivery">Yetkazib berish usuli</label>
+                            <select id="ordDelivery">
+                                <option value="Kuryer orqali" data-i18n="del_courier">Kuryer orqali eshikgacha</option>
+                                <option value="Do‘kondan olib ketish" data-i18n="del_pickup">Do‘kondan olib ketish</option>
+                                <option value="Tezkor yetkazib berish (2 soat)" data-i18n="del_express">Tezkor yetkazib berish (2 soat)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="ordPayment" data-i18n="label_payment">To‘lov usuli</label>
+                            <select id="ordPayment">
+                                <option value="Naqd pul" data-i18n="pay_cash">Naqd pul (yetkazilganda)</option>
+                                <option value="Plastik karta" data-i18n="pay_card">Plastik karta (Uzcard / Humo)</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="ordNote" data-i18n="label_order_note">Buyurtma izohi</label>
+                        <textarea id="ordNote" rows="2" placeholder="Qo‘shimcha izoh (ixtiyoriy)..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold w-100 btn-lg" data-i18n="btn_confirm_order">Buyurtmani tasdiqlash</button>
+                </form>
+
+                <div class="checkout-summary">
+                    <h4 data-i18n="order_summary_title">Sizning buyurtmangiz</h4>
+                    <div id="checkoutItemsList"></div>
+                    <div class="checkout-total">
+                        <strong data-i18n="cart_total">Umumiy narx:</strong>
+                        <strong id="checkoutTotalAmount" class="text-gold">0 so‘m</strong>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
